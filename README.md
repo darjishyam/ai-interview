@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 PrepAI - AI-Powered Mock Interview & Resume Analyzer Platform
 
-## Getting Started
+PrepAI is a next-generation interview preparation platform built to give developers the upper hand. Featuring live AI-driven technical interviews, real-time voice answers, and ATS-optimized resume analysis, PrepAI bridges the gap between practice and perfection.
 
-First, run the development server:
+## ✨ Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **🧠 Live AI Mock Interviews**: Dynamic, context-aware technical questions based on your chosen tech stack.
+- **🎤 Voice Answers (Web Speech API)**: Practice speaking your answers aloud with real-time transcription.
+- **📊 AI Feedback Scorecards**: Get graded on Technical Accuracy and Communication with actionable improvement tips.
+- **📄 ATS Resume Analyzer**: Paste your resume to get an instant 0-100 ATS score, missing skills detection, and formatting feedback.
+- **📈 Progress Dashboard**: Track your growth over time with Recharts-powered data visualizations (Score Trends & Category Performance).
+- **🎨 Premium UI**: Built with Shadcn UI, Tailwind CSS, Next Themes (Dark Mode), and Framer Motion for a stunning, glassmorphism-inspired aesthetic.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Tech Stack
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Framework**: [Next.js 14](https://nextjs.org/) (App Router)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/) & [Shadcn UI](https://ui.shadcn.com/)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Data Visualization**: [Recharts](https://recharts.org/)
+- **Authentication**: [NextAuth.js](https://next-auth.js.org/)
+- **Icons**: [Lucide React](https://lucide.dev/)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🚀 Getting Started
 
-## Learn More
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/darjishyam/ai-interview.git
+   cd ai-interview
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3. **Set up Environment Variables**
+   Create a `.env.local` file in the root directory and add your required keys (e.g., API keys for the AI backend, NextAuth secret).
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+4. **Run the development server**
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-## Deploy on Vercel
+## 💡 How it Works
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. **Upload Resume**: Get an instant ATS score and identify skill gaps.
+2. **Select Stack**: Choose what you want to be interviewed on (e.g., React, Node.js, System Design).
+3. **Answer Live**: Use the microphone to answer questions within the 3-minute time limit.
+4. **Review Feedback**: Get graded instantly and review your personalized AI scorecard.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🤝 Contributing
+Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/darjishyam/ai-interview/issues).
+
+---
+*Built with passion to help developers nail their next big opportunity.*
